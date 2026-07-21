@@ -13,8 +13,8 @@ from .. import _normalization
 from .._shutil import rmdir as _rm
 from .egg_info import egg_info as egg_info_cls
 
-from distutils import log
-from distutils.core import Command
+from setuptools._distutils import log
+from setuptools._distutils.core import Command
 
 
 class dist_info(Command):
